@@ -1,5 +1,5 @@
 [tools]
-node = "24.12.0"
+node = "26.15.0"
 "npm:pnpm" = "10.27.0"
 
 [settings]
